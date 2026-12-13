@@ -1,0 +1,18 @@
+{
+  "worker": "https://resolvers.simone-scorrano-2011.workers.dev",
+  "providers": {
+    "scorezone": {
+      "site": "https://scorezonetv.cv/tv.html",
+      "api": "https://testscore.pxxl.pro",
+      "endpoint": "/api/tv/channels/<id>/playback",
+      "note": "URL HLS firmati con scadenza: il worker risolve al volo (rotta /sz), prova FHD e poi HD. Il player non serve alcun header."
+    },
+    "sports4u": {
+      "site": "https://sports4u.st/guide",
+      "api": "https://www.sports4u.st",
+      "endpoint": "/api/streams/channels/<id>",
+      "note": "Gate anti-bot PBKDF2 + link watch firmati (150 s): il worker risolve gate e watch da solo (rotta /s4u). Fonte dei canali Basket/NBA, Tennis, Mix, Legend."
+    }
+  },
+  "note": "playlist M3U con URL stabili del worker: non cambia MAI, i token li rinnova il worker"
+}
