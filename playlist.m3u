@@ -1,0 +1,137 @@
+#EXTM3U
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-24-it.png" group-title="Sky Sport IT",Sky Sport 24
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=SKY%20SPORT%2024
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-uno-it.png" group-title="Sky Sport IT",Sky Sport Uno
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=SKY%20SPORT%20UNO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-arena-it.png" group-title="Sky Sport IT",Sky Sport Arena
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=SKY%20SPORT%20ARENA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-calcio-it.png" group-title="Sky Sport IT",Sky Sport Calcio
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=SKY%20SPORT%20CALCIO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-f1-it.png" group-title="Sky Sport IT",Sky Sport F1
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=SKY%20SPORT%20F1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-motogp-it.png" group-title="Sky Sport IT",Sky Sport MotoGP
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=SKY%20SPORT%20MOTOGP
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-football-it.png" group-title="Sky Sport IT",Sky Sport Football
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=SKY%20SPORT%20FOOTBALL
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-golf-it.png" group-title="Sky Sport IT",Sky Sport Golf
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=SKY%20SPORT%20GOLF
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-max-it.png" group-title="Sky Sport IT",Sky Sport Max
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=SKY%20SPORT%20MAX
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-bar-it.png" group-title="Sky Sport IT",Sky Sport Bar PrimeVideo
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=SKY%20SPORT%20BAR%20PRIMEVIDEO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/DAZN_1_logo.png" group-title="DAZN IT",DAZN 1
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=DAZN%201
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/DAZN_1_logo.png" group-title="DAZN IT",DAZN 2
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=DAZN%202
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/DAZN_1_logo.png" group-title="DAZN IT",DAZN 3
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=DAZN%203
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/DAZN_1_logo.png" group-title="DAZN IT",DAZN 4
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=DAZN%204
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/DAZN_1_logo.png" group-title="DAZN IT",DAZN 10
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=DAZN%2010
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/DAZN_1_logo.png" group-title="DAZN IT",DAZN 11
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=DAZN%2011
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/DAZN_1_logo.png" group-title="DAZN IT",Zona DAZN
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=ZONA%20DAZN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/DAZN_1_logo.png" group-title="DAZN IT",Zona DAZN Serie A
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=DAZN%20%3A%20ZONA%20DAZN%20SERIE%20A
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/eurosport-1-es.png" group-title="Eurosport IT",Eurosport 1
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=EUROSPORT%201
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/eurosport-2-es.png" group-title="Eurosport IT",Eurosport 2
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=EUROSPORT%202
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/rai-1-it.png" group-title="Italy FTA",Rai 1
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=RAI%201
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/rai-2-it.png" group-title="Italy FTA",Rai 2
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=RAI%202
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/rai-3-it.png" group-title="Italy FTA",Rai 3
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=RAI%203
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/rai-4-it.png" group-title="Italy FTA",Rai 4
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=RAI%204
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/rai-5-it.png" group-title="Italy FTA",Rai 5
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=RAI%205
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/rai-news-24-it.png" group-title="Italy FTA",Rai News 24
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=RAI%20NEWS%2024
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/canale5-it.png" group-title="Italy FTA",Canale 5
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=CANALE%205
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/italia1-it.png" group-title="Italy FTA",Italia 1
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=ITALIA%201
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/rete4-it.png" group-title="Italy FTA",Rete 4
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=RETE%204
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/la7-it.png" group-title="Italy FTA",La 7
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=LA%207
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/nove-it.png" group-title="Italy FTA",Nove
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=NOVE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/tv8-it.png" group-title="Italy FTA",TV8
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=TV8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/mediaset-extra-it.png" group-title="Italy FTA",Mediaset Extra
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=MEDIASET%20EXTRA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:network-caching=10000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/caccia-pesca-it.png" group-title="Italy FTA",Caccia e Pesca
+https://resolvers.simone-scorrano-2011.workers.dev/sz?ch=CACCIA%20E%20PESCA
