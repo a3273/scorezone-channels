@@ -1,10 +1,11 @@
 """Provider Sports4U (sports4u.st).
 
-Fonte dei canali che su ScoreZone mancano: Sky Sport Basket (NBA/LBA),
-Tennis, Mix, Legend, piu' riserve per i canali Sky e DAZN 1.
+Fonte dei soli canali Sky Sport che su ScoreZone mancano: Basket (NBA/LBA),
+Tennis, Mix, Legend (richiesta dell'utente: da sports4u solo i canali Sky
+Sport non presenti su scorezonetv).
 Il worker supera da solo il gate anti-bot (prova di lavoro PBKDF2 +
 clearance 30 min in cache), firma il link watch (valido 150 s) e serve i
-segmenti via proxy /s4u-seg. La playlist non cambia MAI.
+segmenti via proxy. La playlist non cambia MAI.
 """
 
 from urllib.parse import quote
