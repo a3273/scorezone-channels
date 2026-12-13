@@ -1,18 +1,14 @@
 {
   "worker": "https://resolvers.simone-scorrano-2011.workers.dev",
+  "worker_version": "TVNOW-CF v12.1",
   "providers": {
     "scorezone": {
       "site": "https://scorezonetv.cv/tv.html",
       "api": "https://testscore.pxxl.pro",
       "endpoint": "/api/tv/channels/<id>/playback",
-      "note": "URL HLS firmati con scadenza: il worker risolve al volo (rotta /sz), prova FHD e poi HD. Il player non serve alcun header."
-    },
-    "sports4u": {
-      "site": "https://sports4u.st/guide",
-      "api": "https://www.sports4u.st",
-      "endpoint": "/api/streams/channels/<id>",
-      "note": "Gate anti-bot PBKDF2 + link watch firmati (150 s): il worker risolve gate e watch da solo (rotta /s4u). Fonte dei canali Basket/NBA, Tennis, Mix, Legend."
+      "route": "/scz?ch=<slug>",
+      "note": "URL HLS firmati con scadenza ~7-10 min: il worker risolve al volo (rotta /scz), prova FHD (scz) e poi HD (sczb), ?sq=fhd|hd per forzare. Il player non serve alcun header. ID dei 14 canali della playlist verificati con POST playback HTTP 200 (13/12/2026, 26/26 varianti)."
     }
   },
-  "note": "playlist M3U con URL stabili del worker: non cambia MAI, i token li rinnova il worker"
+  "note": "Playlist con soli canali sportivi premium italiani (Sky Sport, Eurosport, DAZN) via ScoreZone. URL stabili del worker: la playlist non cambia MAI, i token li rinnova il worker. Zona DAZN Serie A e' la variante sczb di dazn-zona (rotazione automatica del worker)."
 }
