@@ -33,14 +33,6 @@
       ]
     },
     {
-      "name": "Sky Sport Football",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-football-it.png",
-      "group": "Sky Sport IT",
-      "streams": [
-        { "name": "ScoreZone FHD/HD", "provider": "scorezone", "priority": 1, "slug": "sky-sport-football" }
-      ]
-    },
-    {
       "name": "Sky Sport Max",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-max-it.png",
       "group": "Sky Sport IT",
@@ -70,14 +62,6 @@
       "group": "Sky Sport IT",
       "streams": [
         { "name": "ScoreZone PPV FHD/HD", "provider": "scorezone", "priority": 1, "slug": "sky-sport-motogp" }
-      ]
-    },
-    {
-      "name": "Sky Sport Bar PrimeVideo",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-bar-it.png",
-      "group": "Sky Sport IT",
-      "streams": [
-        { "name": "ScoreZone FHD/HD", "provider": "scorezone", "priority": 1, "slug": "sky-sport-bar" }
       ]
     },
     {
