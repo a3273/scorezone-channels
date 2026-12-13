@@ -17,10 +17,6 @@ https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=sky-sport-arena
 https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=sky-sport-calcio
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-football-it.png" group-title="Sky Sport IT",Sky Sport Football
-https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=sky-sport-football
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-max-it.png" group-title="Sky Sport IT",Sky Sport Max
 https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=sky-sport-max
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -35,10 +31,6 @@ https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=sky-sport-f1
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-motogp-it.png" group-title="Sky Sport IT",Sky Sport MotoGP
 https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=sky-sport-motogp
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:network-caching=10000
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-bar-it.png" group-title="Sky Sport IT",Sky Sport Bar PrimeVideo
-https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=sky-sport-bar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-tennis-it.png" group-title="Sky Sport IT",Sky Sport Tennis
