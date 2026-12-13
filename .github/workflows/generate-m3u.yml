@@ -1,0 +1,29 @@
+name: Generate M3U
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "channels.json"
+      - "providers/**"
+      - "generate_m3u.py"
+      - "base.json"
+  workflow_dispatch:
+
+permissions: { contents: write }
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Generate playlist
+        run: python generate_m3u.py
+      - name: Commit (playlist, status, versione)
+        run: |
+          git config user.name "scorezone-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add channels.json playlist.m3u status.json version.txt
+          git diff --cached --quiet && echo "no changes" || (git commit --no-verify -m "update: $(date -u +%Y-%m-%d_%H:%M)" && git push)
