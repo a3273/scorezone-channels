@@ -119,7 +119,7 @@
       "streams": [
         { "name": "ScoreZone HD", "provider": "scorezone", "priority": 1, "slug": "dazn-1" }
       ]
-    };
+    }
       {
       "name": "RSI La 1 HD",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/rsi-la1-ch.png",
