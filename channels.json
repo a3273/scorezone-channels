@@ -89,22 +89,6 @@
       ]
     },
     {
-      "name": "Sky Sport Mix",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-mix-it.png",
-      "group": "Sky Sport IT",
-      "streams": [
-        { "name": "Sports4U HD", "provider": "sports4u", "priority": 1, "slug": "sky-sport-mix" }
-      ]
-    },
-    {
-      "name": "Sky Sport Legend",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-legend-it.png",
-      "group": "Sky Sport IT",
-      "streams": [
-        { "name": "Sports4U HD", "provider": "sports4u", "priority": 1, "slug": "sky-sport-legend" }
-      ]
-    },
-    {
       "name": "Eurosport 1",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/eurosport-1-es.png",
       "group": "Eurosport IT",
