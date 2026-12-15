@@ -54,11 +54,11 @@ https://resolvers.simone-scorrano-2011.workers.dev/live?ch=eurosport-2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/DAZN_1_logo.png" group-title="Italy",Zona DAZN
-https://resolvers.simone-scorrano-2011.workers.dev/live?ch=dazn-zona
+https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=dazn-zona
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/DAZN_1_logo.png" group-title="Italy",DAZN 1
-https://resolvers.simone-scorrano-2011.workers.dev/live?ch=dazn-1
+https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=dazn-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/rsi-la1-ch.png" group-title="Italy",RSI La 1 HD
