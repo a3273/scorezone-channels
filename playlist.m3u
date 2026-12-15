@@ -38,11 +38,11 @@ https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=sky-sport-motogp
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-tennis-it.png" group-title="Sky Sport IT",Sky Sport Tennis
-https://resolvers.simone-scorrano-2011.workers.dev/s4u?ch=sky-sport-tennis
+https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-tennis
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-nba-it.png" group-title="Sky Sport IT",Sky Sport Basket
-https://resolvers.simone-scorrano-2011.workers.dev/s4u?ch=sky-sport-basket
+https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-basket
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/eurosport-1-es.png" group-title="Eurosport IT",Eurosport 1
