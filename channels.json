@@ -3,137 +3,222 @@
     {
       "name": "Sky Sport 24",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-24-it.png",
-      "group": "Sky Sport IT",
+      "group": "Italy",
       "streams": [
-        { "name": "ScoreZone FHD/HD", "provider": "scorezone", "priority": 1, "slug": "sky-sport-24" }
+        {
+          "name": "ScoreZone FHD/HD",
+          "provider": "scorezone",
+          "priority": 1,
+          "slug": "sky-sport-24"
+        }
       ]
     },
     {
       "name": "Sky Sport Uno",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-uno-it.png",
-      "group": "Sky Sport IT",
+      "group": "Italy",
       "streams": [
-        { "name": "ScoreZone FHD/HD", "provider": "scorezone", "priority": 1, "slug": "sky-sport-uno" }
+        {
+          "name": "ScoreZone FHD/HD",
+          "provider": "scorezone",
+          "priority": 1,
+          "slug": "sky-sport-uno"
+        }
       ]
     },
     {
       "name": "Sky Sport Arena",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-arena-it.png",
-      "group": "Sky Sport IT",
+      "group": "Italy",
       "streams": [
-        { "name": "ScoreZone FHD/HD", "provider": "scorezone", "priority": 1, "slug": "sky-sport-arena" }
+        {
+          "name": "ScoreZone FHD/HD",
+          "provider": "scorezone",
+          "priority": 1,
+          "slug": "sky-sport-arena"
+        }
       ]
     },
     {
       "name": "Sky Sport Calcio",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-calcio-it.png",
-      "group": "Sky Sport IT",
+      "group": "Italy",
       "streams": [
-        { "name": "ScoreZone FHD/HD", "provider": "scorezone", "priority": 1, "slug": "sky-sport-calcio" }
+        {
+          "name": "ScoreZone FHD/HD",
+          "provider": "scorezone",
+          "priority": 1,
+          "slug": "sky-sport-calcio"
+        }
       ]
     },
     {
       "name": "Sky Sport Football",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-football-it.png",
-      "group": "Sky Sport IT",
+      "group": "Italy",
       "streams": [
-        { "name": "ScoreZone FHD/HD", "provider": "scorezone", "priority": 1, "slug": "sky-sport-football" }
+        {
+          "name": "ScoreZone FHD/HD",
+          "provider": "scorezone",
+          "priority": 1,
+          "slug": "sky-sport-football"
+        }
       ]
     },
     {
       "name": "Sky Sport Max",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-max-it.png",
-      "group": "Sky Sport IT",
+      "group": "Italy",
       "streams": [
-        { "name": "ScoreZone HD", "provider": "scorezone", "priority": 1, "slug": "sky-sport-max" }
+        {
+          "name": "Live HD",
+          "provider": "live",
+          "priority": 1,
+          "slug": "sky-sport-max"
+        }
       ]
     },
     {
       "name": "Sky Sport Golf",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-golf-it.png",
-      "group": "Sky Sport IT",
+      "group": "Italy",
       "streams": [
-        { "name": "ScoreZone FHD/HD", "provider": "scorezone", "priority": 1, "slug": "sky-sport-golf" }
+        {
+          "name": "ScoreZone FHD/HD",
+          "provider": "scorezone",
+          "priority": 1,
+          "slug": "sky-sport-golf"
+        }
       ]
     },
     {
       "name": "Sky Sport F1",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-f1-it.png",
-      "group": "Sky Sport IT",
+      "group": "Italy",
       "streams": [
-        { "name": "ScoreZone FHD/HD", "provider": "scorezone", "priority": 1, "slug": "sky-sport-f1" }
+        {
+          "name": "ScoreZone FHD/HD",
+          "provider": "scorezone",
+          "priority": 1,
+          "slug": "sky-sport-f1"
+        }
       ]
     },
     {
       "name": "Sky Sport MotoGP",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-motogp-it.png",
-      "group": "Sky Sport IT",
+      "group": "Italy",
       "streams": [
-        { "name": "ScoreZone PPV FHD/HD", "provider": "scorezone", "priority": 1, "slug": "sky-sport-motogp" }
+        {
+          "name": "ScoreZone PPV FHD/HD",
+          "provider": "scorezone",
+          "priority": 1,
+          "slug": "sky-sport-motogp"
+        }
       ]
     },
     {
       "name": "Sky Sport Tennis",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-tennis-it.png",
-      "group": "Sky Sport IT",
+      "group": "Italy",
       "streams": [
-        { "name": "Sports4U HD", "provider": "sports4u", "priority": 1, "slug": "sky-sport-tennis" }
+        {
+          "name": "Sports4U HD",
+          "provider": "sports4u",
+          "priority": 1,
+          "slug": "sky-sport-tennis"
+        }
       ]
     },
     {
       "name": "Sky Sport Basket",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-nba-it.png",
-      "group": "Sky Sport IT",
+      "group": "Italy",
       "streams": [
-        { "name": "Sports4U HD", "provider": "sports4u", "priority": 1, "slug": "sky-sport-basket" }
+        {
+          "name": "Sports4U HD",
+          "provider": "sports4u",
+          "priority": 1,
+          "slug": "sky-sport-basket"
+        }
       ]
     },
     {
       "name": "Eurosport 1",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/eurosport-1-es.png",
-      "group": "Eurosport IT",
+      "group": "Italy",
       "streams": [
-        { "name": "ScoreZone FHD/HD", "provider": "scorezone", "priority": 1, "slug": "eurosport-1" }
+        {
+          "name": "ScoreZone FHD/HD",
+          "provider": "scorezone",
+          "priority": 1,
+          "slug": "eurosport-1"
+        }
       ]
     },
     {
       "name": "Eurosport 2",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/eurosport-2-es.png",
-      "group": "Eurosport IT",
+      "group": "Italy",
       "streams": [
-        { "name": "ScoreZone FHD/HD", "provider": "scorezone", "priority": 1, "slug": "eurosport-2" }
+        {
+          "name": "Live HD",
+          "provider": "live",
+          "priority": 1,
+          "slug": "eurosport-2"
+        }
       ]
     },
     {
       "name": "Zona DAZN",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7c/DAZN_1_logo.png",
-      "group": "DAZN IT",
+      "group": "Italy",
       "streams": [
-        { "name": "ScoreZone HD", "provider": "scorezone", "priority": 1, "slug": "dazn-zona" }
+        {
+          "name": "Live HD",
+          "provider": "live",
+          "priority": 1,
+          "slug": "dazn-zona"
+        }
       ]
     },
     {
       "name": "DAZN 1",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7c/DAZN_1_logo.png",
-      "group": "DAZN IT",
+      "group": "Italy",
       "streams": [
-        { "name": "ScoreZone HD", "provider": "scorezone", "priority": 1, "slug": "dazn-1" }
+        {
+          "name": "Live HD",
+          "provider": "live",
+          "priority": 1,
+          "slug": "dazn-1"
+        }
       ]
     },
     {
       "name": "RSI La 1 HD",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/rsi-la1-ch.png",
-      "group": "RSI",
+      "group": "Italy",
       "streams": [
-        { "name": "ScoreZone HD", "provider": "scorezone", "priority": 1, "slug": "rsi-la-1" }
+        {
+          "name": "ScoreZone HD",
+          "provider": "scorezone",
+          "priority": 1,
+          "slug": "rsi-la-1"
+        }
       ]
     },
     {
       "name": "RSI La 2 HD",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/rsi-la2-ch.png",
-      "group": "RSI",
+      "group": "Italy",
       "streams": [
-        { "name": "ScoreZone HD", "provider": "scorezone", "priority": 1, "slug": "rsi-la-2" }
+        {
+          "name": "ScoreZone HD",
+          "provider": "scorezone",
+          "priority": 1,
+          "slug": "rsi-la-2"
+        }
       ]
     }
   ]
