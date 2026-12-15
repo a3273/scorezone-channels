@@ -175,8 +175,8 @@
       "group": "Italy",
       "streams": [
         {
-          "name": "Live HD",
-          "provider": "live",
+          "name": "ScoreZone HD",
+          "provider": "scorezone",
           "priority": 1,
           "slug": "dazn-zona"
         }
@@ -188,8 +188,8 @@
       "group": "Italy",
       "streams": [
         {
-          "name": "Live HD",
-          "provider": "live",
+          "name": "ScoreZone HD",
+          "provider": "scorezone",
           "priority": 1,
           "slug": "dazn-1"
         }
