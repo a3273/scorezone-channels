@@ -17,10 +17,6 @@ https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=sky-sport-arena
 https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=sky-sport-calcio
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-football-it.png" group-title="Italy",Sky Sport Football
-https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=sky-sport-football
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-max-it.png" group-title="Italy",Sky Sport Max
 https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-max
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
