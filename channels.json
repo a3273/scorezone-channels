@@ -58,8 +58,8 @@
       "group": "Italy",
       "streams": [
         {
-          "name": "Live HD",
-          "provider": "live",
+          "name": "Sports4U HD",
+          "provider": "sports4u",
           "priority": 1,
           "slug": "sky-sport-max"
         }
@@ -149,8 +149,8 @@
       "group": "Italy",
       "streams": [
         {
-          "name": "Live HD",
-          "provider": "live",
+          "name": "ScoreZone FHD/HD",
+          "provider": "scorezone",
           "priority": 1,
           "slug": "eurosport-2"
         }
