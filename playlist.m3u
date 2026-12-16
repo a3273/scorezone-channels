@@ -57,9 +57,9 @@ https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=dazn-zona
 https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=dazn-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/rsi-la1-ch.png" group-title="Italy",RSI La 1 HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/rsi-la1-ch.png" group-title="Italy",RSI La 1
 https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=rsi-la-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/rsi-la2-ch.png" group-title="Italy",RSI La 2 HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/rsi-la2-ch.png" group-title="Italy",RSI La 2
 https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=rsi-la-2
