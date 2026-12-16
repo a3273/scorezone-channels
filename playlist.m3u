@@ -18,7 +18,7 @@ https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=sky-sport-calcio
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-max-it.png" group-title="Italy",Sky Sport Max
-https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-max
+https://resolvers.simone-scorrano-2011.workers.dev/s4u?ch=sky-sport-max
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-golf-it.png" group-title="Italy",Sky Sport Golf
@@ -46,7 +46,7 @@ https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=eurosport-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/eurosport-2-es.png" group-title="Italy",Eurosport 2
-https://resolvers.simone-scorrano-2011.workers.dev/live?ch=eurosport-2
+https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=eurosport-2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/DAZN_1_logo.png" group-title="Italy",Zona DAZN
