@@ -2,19 +2,19 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-24-it.png" group-title="Italy",Sky Sport 24
-https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=sky-sport-24
+https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-24&p=scz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-uno-it.png" group-title="Italy",Sky Sport Uno
-https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=sky-sport-uno
+https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-uno&p=scz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-arena-it.png" group-title="Italy",Sky Sport Arena
-https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=sky-sport-arena
+https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-arena&p=scz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-calcio-it.png" group-title="Italy",Sky Sport Calcio
-https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=sky-sport-calcio
+https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-calcio&p=scz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-max-it.png" group-title="Italy",Sky Sport Max
@@ -22,15 +22,15 @@ https://resolvers.simone-scorrano-2011.workers.dev/s4u?ch=sky-sport-max
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-golf-it.png" group-title="Italy",Sky Sport Golf
-https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=sky-sport-golf
+https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-golf&p=scz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-f1-it.png" group-title="Italy",Sky Sport F1
-https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=sky-sport-f1
+https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-f1&p=scz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-motogp-it.png" group-title="Italy",Sky Sport MotoGP
-https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=sky-sport-motogp
+https://resolvers.simone-scorrano-2011.workers.dev/live?ch=sky-sport-motogp&p=scz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/sky-sport-tennis-it.png" group-title="Italy",Sky Sport Tennis
@@ -42,24 +42,24 @@ https://resolvers.simone-scorrano-2011.workers.dev/s4u?ch=sky-sport-basket
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/eurosport-1-es.png" group-title="Italy",Eurosport 1
-https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=eurosport-1
+https://resolvers.simone-scorrano-2011.workers.dev/live?ch=eurosport-1&p=scz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/eurosport-2-es.png" group-title="Italy",Eurosport 2
-https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=eurosport-2
+https://resolvers.simone-scorrano-2011.workers.dev/live?ch=eurosport-2&p=scz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/DAZN_1_logo.png" group-title="Italy",Zona DAZN
-https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=dazn-zona
+https://resolvers.simone-scorrano-2011.workers.dev/live?ch=dazn-zona&p=scz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/DAZN_1_logo.png" group-title="Italy",DAZN 1
-https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=dazn-1
+https://resolvers.simone-scorrano-2011.workers.dev/live?ch=dazn-1&p=scz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/rsi-la1-ch.png" group-title="Italy",RSI La 1
-https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=rsi-la-1
+https://resolvers.simone-scorrano-2011.workers.dev/live?ch=rsi-la-1&p=scz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:network-caching=10000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/rsi-la2-ch.png" group-title="Italy",RSI La 2
-https://resolvers.simone-scorrano-2011.workers.dev/scz?ch=rsi-la-2
+https://resolvers.simone-scorrano-2011.workers.dev/live?ch=rsi-la-2&p=scz
