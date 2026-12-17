@@ -7,6 +7,7 @@ header Origin/Referer scorezonetv.cv) e serve i segmenti via proxy /seg.
 
 Lo slug e' quello della mappa canali del worker (v12.1): il worker prova da
 solo la variante FHD (scz) e poi la HD (sczb). La playlist non cambia MAI.
+URL: /live?ch=<slug>&p=scz -> il worker usa SEMPRE il provider scz.
 
 Tutti gli ID mappati verificati con POST playback HTTP 200 il 13/12/2026.
 """
@@ -21,7 +22,7 @@ def resolve(channel, stream):
     if not slug:
         raise ValueError("serve lo slug del canale (mappa worker v12.1)")
     return {
-        "url": WORKER_BASE + "/scz?ch=" + quote(slug),
+        "url": WORKER_BASE + "/live?ch=" + quote(slug) + "&p=scz",
         "provider": "scorezone",
         "quality": "FHD/HD",
         "headers": {},
