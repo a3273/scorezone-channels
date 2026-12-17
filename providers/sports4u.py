@@ -1,7 +1,8 @@
 """Provider Sports4U (canali Sky Sport Tennis e Basket).
 
-Usa la rotta dedicata /s4u del worker: il worker risolve il canale dal
-fornitore Sports4U e serve playlist e segmenti. La playlist non cambia MAI.
+Usa il worker con p=s4u: il worker risolve il canale dal fornitore Sports4U
+e serve playlist e segmenti. La playlist non cambia MAI.
+URL: /live?ch=<slug>&p=s4u -> il worker usa SEMPRE il provider s4u.
 """
 
 from urllib.parse import quote
@@ -14,7 +15,7 @@ def resolve(channel, stream):
     if not slug:
         raise ValueError("serve lo slug del canale")
     return {
-        "url": WORKER_BASE + "/s4u?ch=" + quote(slug),
+        "url": WORKER_BASE + "/live?ch=" + quote(slug) + "&p=s4u",
         "provider": "sports4u",
         "quality": "HD",
         "headers": {},
